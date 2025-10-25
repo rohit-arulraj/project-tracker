@@ -4,10 +4,10 @@ import { Book, LogOut, Upload, Calendar, CheckCircle, Clock, User, Users } from 
 // Initial data structure
 const initialData = {
   users: [
-    { id: 'T001', name: 'Dr. Sarah Johnson', email: 'teacher@college.edu', password: 'teacher123', role: 'teacher' },
-    { id: 'S001', name: 'John Smith', email: 'john@student.edu', password: 'student123', role: 'student' },
-    { id: 'S002', name: 'Emma Davis', email: 'emma@student.edu', password: 'student123', role: 'student' },
-    { id: 'S003', name: 'Michael Chen', email: 'michael@student.edu', password: 'student123', role: 'student' }
+     { id: 'T001', name: 'Ranjith Kumar', email: 'teacher@college.edu', password: '5555', role: 'teacher' },
+    { id: 'S001', name: 'Rohit', email: 'rohit@student.edu', password: '1234', role: 'student' },
+    { id: 'S002', name: 'Siddhu', email: 'siddhu@student.edu', password: '1234', role: 'student' },
+    { id: 'S003', name: 'Vishal', email: 'vishal@student.edu', password: '1234', role: 'student' }
   ],
   projects: [],
   submissions: []
@@ -69,7 +69,7 @@ function App() {
       setCurrentUser(user);
       setLoginForm({ identifier: '', password: '' });
     } else {
-      alert('Invalid credentials. Try:\nTeacher: teacher@college.edu / teacher123\nStudent: S001 / student123');
+      alert('Invalid credentials. Try:\nTeacher: teacher@college.edu / 5555\nStudent: S001 / 1234');
     }
   };
 
@@ -293,8 +293,8 @@ function App() {
           
           <div className="mt-6 p-4 bg-gray-50 rounded-lg text-sm text-gray-600">
             <p className="font-semibold mb-2">Demo Credentials:</p>
-            <p><strong>Teacher:</strong> teacher@college.edu / teacher123</p>
-            <p><strong>Student:</strong> S001 / student123</p>
+            <p><strong>Teacher:</strong> teacher@college.edu / 5555</p>
+            <p><strong>Student:</strong> S001 / 1234</p>
           </div>
         </div>
       </div>
